@@ -1,5 +1,3 @@
-Welcome to the dma2023r wiki!
-
 #PCA
 from sklearn.decomposition import PCA
 
